@@ -4,6 +4,8 @@
 
 # INTRO
 
+This page needs better formatting... If you have and ideas, feel free to open an issue.
+
 Most api calls follow the following format:
 
 > https://floatplane.com/api/v3/creator/list
