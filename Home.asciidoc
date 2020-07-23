@@ -20,9 +20,15 @@ Most api calls follow the following format:
 
 ### 	activation/email
 
-> /confirm?code={code}&username={user}
->
-> /request?email={email}
+#### email
+
+##### confirm
+
+> ?code={code}&username={user}
+
+##### request
+
+> ?email={email}
 
 
 
@@ -30,19 +36,31 @@ Most api calls follow the following format:
 
 
 
-### 	administration/moderators
+### 	administration
 
-> /global/add?user={userId}
->
-> /global/remove?user={userId}
->
-> /add?user={userId}
->
-> /remove?user={userId}
->
-> /get/:user
->
-> /list
+#### moderators
+
+##### add
+
+> ?user={userID}
+
+##### get
+
+> /:user
+
+##### global
+
+###### add
+
+> ?user={userID}
+
+##### list
+
+> N/A
+
+##### remove
+
+> ?user={userID}
 
 
 
