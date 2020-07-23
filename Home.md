@@ -1,0 +1,3 @@
+# Hydravion Wiki
+
+## Floatplane API
