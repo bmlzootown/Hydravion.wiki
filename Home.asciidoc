@@ -1,6 +1,16 @@
 :toc:
 
+---
 
+# INTRO
+
+Most api calls follow the following format:
+
+> https://floatplane.com/api/v3/creator/list
+
+/api/{version}/{api-call}
+
+---
 
 # api
 
