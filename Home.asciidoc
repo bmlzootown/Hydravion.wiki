@@ -727,7 +727,7 @@ Most api calls follow the following format:
 
 #### like/dislike
 
-+{id: "blogpostidhere", contentType: "blogPost"}+
+> {id: "blogpostidhere", contentType: "blogPost"}
 
 
 
