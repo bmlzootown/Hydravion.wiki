@@ -711,17 +711,25 @@ Most api calls follow the following format:
 
 ## v3
 
-### 	content/creator
+### 	content
+
+#### creator
 
 > ?id={creatorGUID}&fetchAfter{#}&search={search}
 >
 > Creator's content, with ability to search and fetch older videos
 
-#### 			list
+##### 			list
 
 > ?ids={creatorGUID}&limit={#}
 >
 > Lists creators
+
+#### like/dislike
+
++{id: "blogpostidhere", contentType: "blogPost"}+
+
+
 
 
 
